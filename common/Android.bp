@@ -56,3 +56,21 @@ android_app_import {
     privileged: true,
     system_ext_specific: true,
 }
+
+android_app_import {
+    name: "WallpaperPickerGoogleReleaseMod",
+    owner: "pixel/launcher",
+    apk: "proprietary/system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk",
+    overrides: [
+        "WallpaperPickerGoogleRelease",
+        "ThemePicker",
+        "WallpaperPicker2",
+    ],
+    preprocessed: true,
+    presigned: true,
+    dex_preopt: {
+        enabled: false,
+    },
+    privileged: true,
+    system_ext_specific: true,
+}

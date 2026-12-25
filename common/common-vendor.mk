@@ -10,7 +10,8 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     WeatherPixelPrebuilt_10006113 \
-    NexusLauncherRelease
+    NexusLauncherRelease \
+    WallpaperPickerGoogleReleaseMod
 
 ifeq ($(TARGET_IS_TABLET),true)
 
